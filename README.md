@@ -44,7 +44,14 @@ Software Architect passionate about building scalable and reliable systems.
 **Messaging**  
 - Apache Kafka
 - RabbitMQ
+  
+## 📚 System Design & Architecture
 
+I enjoy designing systems that solve real-world scaling challenges such as:
+- Handling millions of users
+- Designing highly available distributed systems
+- Building cloud-native platforms
+- Implementing real-time event processing
   
 ## 📚 Current Focus
 - Advanced system design
