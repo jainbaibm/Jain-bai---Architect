@@ -21,10 +21,31 @@ Software Architect passionate about building scalable and reliable systems.
 - Docker
 - Kubernetes
 - CI/CD Pipelines
+- Terraform
 
 ## 💻 Tech Stack
-Java | Spring Boot | Kafka | Redis | PostgreSQL | Kubernetes
+**Languages**  
+- JAVA J2EE
+- Python
+- Go
+- Typescript
 
+**Frameworks**  
+- Spring Boot
+- Node.js
+- Express
+
+**Databases**  
+- PostgreSQL
+- MySQL
+- MongoDB
+- Redis
+
+**Messaging**  
+- Apache Kafka
+- RabbitMQ
+
+  
 ## 📚 Current Focus
 - Advanced system design
 - AI-powered architectures
